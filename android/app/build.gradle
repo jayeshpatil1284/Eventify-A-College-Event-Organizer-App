@@ -1,0 +1,53 @@
+plugins {
+    id "com.android.application"
+    id "kotlin-android"
+    // The Flutter Gradle Plugin must be applied after the Android and Kotlin Gradle plugins.
+    id "dev.flutter.flutter-gradle-plugin"
+    id "com.google.gms.google-services"
+}
+
+android {
+    namespace = "com.example.eventify"
+    compileSdk = flutter.compileSdkVersion
+    ndkVersion = flutter.ndkVersion
+
+    compileOptions {
+        coreLibraryDesugaringEnabled true  // ✅ Enable desugaring
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+
+    kotlinOptions {
+        jvmTarget = JavaVersion.VERSION_1_8
+    }
+
+    defaultConfig {
+        applicationId = "com.example.eventify"
+        minSdk = 23
+        targetSdk = flutter.targetSdkVersion
+        versionCode = flutter.versionCode
+        versionName = flutter.versionName
+
+        multiDexEnabled true  // ✅ Enable MultiDex
+    }
+
+    buildTypes {
+        release {
+            signingConfig = signingConfigs.debug
+        }
+    }
+}
+
+dependencies {
+    implementation platform('com.google.firebase:firebase-bom:33.11.0') // ✅ Use Firebase BoM
+    implementation 'com.google.firebase:firebase-messaging' // ✅ Automatically gets the latest version
+    implementation 'com.google.firebase:firebase-firestore:25.1.3'
+    implementation 'org.jetbrains.kotlin:kotlin-stdlib:2.0.21'  // Kotlin standard library
+    coreLibraryDesugaring 'com.android.tools:desugar_jdk_libs:2.1.5'  // ✅ Add desugaring dependency
+    implementation 'androidx.multidex:multidex:2.0.1'  // ✅ Add MultiDex support
+}
+
+flutter {
+    source = "../.."
+}
+apply plugin: 'com.google.gms.google-services'

@@ -1,0 +1,2 @@
+C:/Users/jayes/Downloads/Testing/android/app/.cxx/RelWithDebInfo/251k2o1z/x86/CMakeFiles/edit_cache.dir
+C:/Users/jayes/Downloads/Testing/android/app/.cxx/RelWithDebInfo/251k2o1z/x86/CMakeFiles/rebuild_cache.dir
