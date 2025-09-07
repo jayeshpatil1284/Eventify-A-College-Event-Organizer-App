@@ -7,7 +7,7 @@ class DefaultFirebaseOptions {
   static FirebaseOptions get currentPlatform {
     if (defaultTargetPlatform == TargetPlatform.android) {
       return FirebaseOptions(
-        apiKey: 'AIzaSyDmYU3vORgisVPhXTfQ4sotg4znXOzqobs',  // Your Firebase API key
+        apiKey: 'abcd',  // Your Firebase API key
         appId: '1:194514942159:android:52af95762ee996cd2d1fba',  // Your Android app ID
         messagingSenderId: '194514942159',  // Your messaging sender ID
         projectId: 'eventify-18035',  // Your Firebase project ID
